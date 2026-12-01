@@ -24,6 +24,7 @@ Fero-Skill/
 | Skill | 说明 | 状态 |
 | :--- | :--- | :--- |
 | [project-org](skills/project-org/SKILL.md) | 项目初始化、已有项目规范化改造与巡检（支持通用轻量模式与科研项目模式，含 `plan.md` 管理） | 可用 |
+| [teach](skills/teach/SKILL.md) | 苏格拉底式启发提问教学：先备课给大纲确认，再分 3–7 幕一问一答推进、三级纠偏引导，最后串联总结与随堂检验 | 可用 |
 
 ## 编写约定（三端兼容）
 
