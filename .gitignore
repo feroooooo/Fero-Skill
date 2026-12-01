@@ -1,0 +1,16 @@
+# 本地草稿与临时文件
+tmp/
+
+# 操作系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# 脚本运行缓存
+__pycache__/
+*.pyc
+node_modules/
