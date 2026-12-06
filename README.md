@@ -23,7 +23,8 @@ Fero-Skill/
 
 | Skill | 说明 | 状态 |
 | :--- | :--- | :--- |
-| [project-org](skills/project-org/SKILL.md) | 项目初始化、已有项目规范化改造与巡检（支持通用轻量模式与科研项目模式，含 `plan.md` 管理） | 可用 |
+| [project-org](skills/project-org/SKILL.md) | 通用软件/轻量项目的初始化、已有项目改造与巡检（`docs/spec.md` + `docs/plan.md` + `AGENTS.md`） | 可用 |
+| [research-org](skills/research-org/SKILL.md) | 科研与论文项目的仓库初始化、改造、巡检与分层发布验证（`release/` + `internal/` + `paper/` 及 `plan/explorations/failures` 三件套） | 可用 |
 | [teach](skills/teach/SKILL.md) | 苏格拉底式启发提问教学：先备课给大纲确认，再分 3–7 幕一问一答推进、三级纠偏引导，最后串联总结与随堂检验 | 可用 |
 
 ## 编写约定（三端兼容）
