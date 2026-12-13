@@ -23,7 +23,7 @@ Fero-Skill/
 
 | Skill | 说明 | 状态 |
 | :--- | :--- | :--- |
-| [agents-md](skills/agents-md/SKILL.md) | 项目级 `AGENTS.md` 新建、审阅、补强与瘦身（默认内置意图分级写操作门禁、文档受众分工去重、上下文对齐与先总后分沟通护栏） | 可用 |
+| [agents-md](skills/agents-md/SKILL.md) | 项目级 `AGENTS.md` 新建、审阅、补强与瘦身（默认内置意图分级写操作门禁、文档受众分工去重、上下文对齐/规则可讨论与先总后分沟通护栏） | 可用 |
 | [project-org](skills/project-org/SKILL.md) | 通用软件/轻量项目的初始化、已有项目改造与巡检（`docs/spec.md` + `docs/plan.md` + `AGENTS.md`） | 可用 |
 | [repo-cleanup](skills/repo-cleanup/SKILL.md) | 存量仓库的死代码清理、历史中转壳拆除、架构对称性/生僻命名/脆弱硬编码治理与跨文件模块拆解重构，以及基于定型代码的文档单向去重与事实对齐（通用与科研项目皆宜） | 可用 |
 | [research-org](skills/research-org/SKILL.md) | 科研与论文项目的仓库初始化、改造、巡检与匿名库/公开库全英文分层发布验证（`release/` + `internal/` + `paper/` 及 `plan/explorations/failures` 三件套） | 可用 |
